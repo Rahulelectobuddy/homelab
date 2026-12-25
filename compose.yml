@@ -153,6 +153,7 @@ services:
       PAPERLESS_OCR_LANGUAGE: ${PAPERLESS_OCR_LANGUAGE:-eng}
       PAPERLESS_URL: ${PAPERLESS_URL:-http://localhost:8010}
       PAPERLESS_ALLOWED_HOSTS: "localhost,192.168.1.46,paper.cypherlifeos.space"
+      PAPERLESS_CSRF_TRUSTED_ORIGINS: "https://paper.cypherlifeos.space"
     volumes:
       - paperless_data:/usr/src/paperless/data
       - paperless_media:/usr/src/paperless/media
